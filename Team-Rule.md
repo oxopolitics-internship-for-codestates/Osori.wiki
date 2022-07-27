@@ -38,7 +38,7 @@
     - node & npm version 통일 (lts 기준으로)
 
 3. 환경변수
-    - Node v16.14.2
+    - Node v16.14.0
     - npm v8.5.0
     - .env file 사용
 
