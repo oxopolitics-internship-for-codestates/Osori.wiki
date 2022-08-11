@@ -30,7 +30,7 @@
 
 <details>
 <summary>구영훈</summary>
-* Position: Front-end -> Full-stack
+* Position: Front-end
 
 * Stack
  
