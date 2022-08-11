@@ -37,5 +37,5 @@ Welcome to the Osori wiki!
 
 
 <details><summary>토글</summary>
-
+토글 샘플입니다.
 </details>
