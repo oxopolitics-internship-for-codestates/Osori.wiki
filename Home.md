@@ -35,8 +35,3 @@ Welcome to the Osori wiki!
 [![github badge](http://img.shields.io/badge/GitHUB-신현경-lightcoral?style=for-the-badge&logo=github)](https://github.com/hellohyonee)
 [![github badge](http://img.shields.io/badge/GitHUB-구영훈-mediumslateblue?style=for-the-badge&logo=github)](https://github.com/uknwns)
 
-
-
-<details><summary>토글</summary>
-토글 샘플입니다.
-</details>
