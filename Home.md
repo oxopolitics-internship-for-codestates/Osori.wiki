@@ -1,12 +1,12 @@
 Welcome to the Osori wiki!
 
 ### ![Role](https://img.shields.io/badge/Front_End-blue?style=for-the-badge)
-![react](https://img.shields.io/badge/react-darkgrey?style=for-the-badge&logo=react&logoColor=#61DAFB)
-![Typescript](https://img.shields.io/badge/typescript-darkgrey?style=for-the-badge&logo=typescript&logoColor=#3178C6)
-![styled](https://img.shields.io/badge/styled_components-darkgrey?style=for-the-badge&logo=styled-components&logoColor=#DB7093)
-![victory](https://img.shields.io/badge/victory_chart-darkgrey?style=for-the-badge&logo=victory_chart)
-![styled](https://img.shields.io/badge/axios-darkgrey?style=for-the-badge&logo=axios&logoColor=#DB7093)
-![html](https://img.shields.io/badge/html-darkgrey?style=for-the-badge&logo=html5&logoColor=#E34F26)
+![react](https://img.shields.io/badge/react-grey?style=for-the-badge&logo=react&logoColor=#61DAFB)
+![Typescript](https://img.shields.io/badge/typescript-grey?style=for-the-badge&logo=typescript&logoColor=#3178C6)
+![styled](https://img.shields.io/badge/styled_components-grey?style=for-the-badge&logo=styled-components&logoColor=#DB7093)
+![victory](https://img.shields.io/badge/victory_chart-grey?style=for-the-badge&logo=victory_chart)
+![styled](https://img.shields.io/badge/axios-grey?style=for-the-badge&logo=axios&logoColor=#DB7093)
+![html](https://img.shields.io/badge/html-grey?style=for-the-badge&logo=html5&logoColor=#E34F26)
 
 ### ![Role](https://img.shields.io/badge/Back_End-grey?style=for-the-badge)
 ![Typescript](https://img.shields.io/badge/typescript-darkgrey?style=for-the-badge&logo=typescript&logoColor=#3178C6)
