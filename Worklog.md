@@ -18,7 +18,7 @@
 ![mongoose](https://img.shields.io/badge/mongoose-grey?style=for-the-badge&logo=mongoose)
 ![ec2](https://img.shields.io/badge/Amazon_EC2-grey?style=for-the-badge&logo=AmazonEC2&logoColor=#FF9900)
 
-* Contriutions
+* Contributions
   * Basic
     - 아이디어 기획
   * Front
@@ -45,7 +45,7 @@
 ![mongoose](https://img.shields.io/badge/mongoose-grey?style=for-the-badge&logo=mongoose)
 ![ec2](https://img.shields.io/badge/Amazon_EC2-grey?style=for-the-badge&logo=AmazonEC2&logoColor=#FF9900)
 
-* Contriutions
+* Contributions
   * Basic
     - 아이디어 기획
   * Front
@@ -67,7 +67,7 @@
 ![html](https://img.shields.io/badge/html-grey?style=for-the-badge&logo=html5&logoColor=#E34F26)
 
 
-* Contriutions
+* Contributions
   * Basic
     - 아이디어 기획
   * Front
