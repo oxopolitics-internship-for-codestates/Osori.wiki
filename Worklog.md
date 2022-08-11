@@ -37,7 +37,6 @@
   ![react](https://img.shields.io/badge/react-grey?style=for-the-badge&logo=react&logoColor=#61DAFB)
 ![Typescript](https://img.shields.io/badge/typescript-grey?style=for-the-badge&logo=typescript&logoColor=#3178C6)
 ![styled](https://img.shields.io/badge/styled_components-grey?style=for-the-badge&logo=styled-components&logoColor=#DB7093)
-![styled](https://img.shields.io/badge/axios-grey?style=for-the-badge&logo=axios&logoColor=#DB7093)
 ![html](https://img.shields.io/badge/html-grey?style=for-the-badge&logo=html5&logoColor=#E34F26)
 
 * Contributions
