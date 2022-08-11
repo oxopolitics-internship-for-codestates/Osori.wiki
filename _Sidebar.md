@@ -1,5 +1,5 @@
 * [Home](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/)
-* [Worklog](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Worklog)
+* [Work-log](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Worklog)
 * [Team Rule](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Team-Rule)
 * [Requirement](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Requirement)
 * [WireFrame](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/WireFrame)
