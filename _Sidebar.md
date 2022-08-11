@@ -1,8 +1,9 @@
-* [홈](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/)
+* [Home](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/)
 * [Worklog](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Worklog)
-* [팀 규칙](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Team-Rule)
+* [Team Rule](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Team-Rule)
+* [Requirement](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Requirement)
+* [WireFrame](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/WireFrame)
 * [API Documents](https://intaekgong.gitbook.io/osori/)
 * [DB schema](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/DB-Schema)
 * [Prototype](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Prototype)
-* [Requirement](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Requirement)
-* [WireFrame](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/WireFrame)
+
