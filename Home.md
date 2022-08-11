@@ -5,10 +5,12 @@ Welcome to the Osori wiki!
 
 
 ### ![Role](https://img.shields.io/badge/Front_End-blue?style=for-the-badge)
+![Role](https://img.shields.io/badge/Worker-black?style=for-the-badge)![Role](https://img.shields.io/badge/_-white?style=for-the-badge)
 ![Role](https://img.shields.io/badge/Front-black?style=for-the-badge)![React](https://img.shields.io/badge/공인택-darkgrey?style=for-the-badge)
 ![Role](https://img.shields.io/badge/Front-black?style=for-the-badge)![React](https://img.shields.io/badge/신현경-darkgrey?style=for-the-badge)
 ![Role](https://img.shields.io/badge/Front-black?style=for-the-badge)![React](https://img.shields.io/badge/구영훈-darkgrey?style=for-the-badge)
 
+![Role](https://img.shields.io/badge/Stack-grey?style=for-the-badge)![Role](https://img.shields.io/badge/_-white?style=for-the-badge)
 ![react](https://img.shields.io/badge/react-grey?style=for-the-badge&logo=react&logoColor=#61DAFB)
 ![Typescript](https://img.shields.io/badge/typescript-grey?style=for-the-badge&logo=typescript&logoColor=#3178C6)
 ![styled](https://img.shields.io/badge/styled_components-grey?style=for-the-badge&logo=styled-components&logoColor=#DB7093)
@@ -19,8 +21,10 @@ Welcome to the Osori wiki!
 
 
 ### ![Role](https://img.shields.io/badge/Back_End-black?style=for-the-badge)
+![Role](https://img.shields.io/badge/Worker-black?style=for-the-badge)![Role](https://img.shields.io/badge/_-white?style=for-the-badge)
 ![Role](https://img.shields.io/badge/Back-black?style=for-the-badge)![React](https://img.shields.io/badge/공인택-darkgrey?style=for-the-badge)
 
+![Role](https://img.shields.io/badge/Stack-grey?style=for-the-badge)![Role](https://img.shields.io/badge/_-white?style=for-the-badge)
 ![Typescript](https://img.shields.io/badge/typescript-grey?style=for-the-badge&logo=typescript&logoColor=#3178C6)
 ![node.js](https://img.shields.io/badge/node.js-grey?style=for-the-badge&logo=node.js&logoColor=#339933)
 ![nestjs](https://img.shields.io/badge/nestjs-grey?style=for-the-badge&logo=nestjs&logoColor=#E0234E)
