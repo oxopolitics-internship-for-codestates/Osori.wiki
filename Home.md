@@ -1,4 +1,8 @@
 Welcome to the Osori wiki!
+<p align="center"><img src="https://user-images.githubusercontent.com/53254487/184176069-dad18843-95bb-4fcd-b83f-4de808898c76.png"></p>
+
+
+
 
 ### ![Role](https://img.shields.io/badge/Front_End-blue?style=for-the-badge)
 ![Role](https://img.shields.io/badge/Front-black?style=for-the-badge)![React](https://img.shields.io/badge/공인택-darkgrey?style=for-the-badge)
