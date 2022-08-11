@@ -3,6 +3,7 @@
 <details>
 <summary>공인택</summary>
 * Position: Front-end -> Full-stack
+
 * Stack
  
   ![react](https://img.shields.io/badge/react-grey?style=for-the-badge&logo=react&logoColor=#61DAFB)
@@ -30,6 +31,7 @@
 <details>
 <summary>구영훈</summary>
 * Position: Front-end -> Full-stack
+
 * Stack
  
   ![react](https://img.shields.io/badge/react-grey?style=for-the-badge&logo=react&logoColor=#61DAFB)
@@ -57,6 +59,7 @@
 <details>
 <summary>신현경</summary>
 * Position: Front-end
+
 * Stack
  
   ![react](https://img.shields.io/badge/react-grey?style=for-the-badge&logo=react&logoColor=#61DAFB)
