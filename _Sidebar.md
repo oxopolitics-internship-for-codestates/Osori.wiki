@@ -5,3 +5,4 @@
 * [DB schema](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/DB-Schema)
 * [Prototype](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Prototype)
 * [Requirement](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Requirement)
+* [WireFrame](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/WireFrame)
