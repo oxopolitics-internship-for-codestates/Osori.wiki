@@ -8,7 +8,7 @@ Welcome to the Osori wiki!
 ![styled](https://img.shields.io/badge/axios-grey?style=for-the-badge&logo=axios&logoColor=#DB7093)
 ![html](https://img.shields.io/badge/html-grey?style=for-the-badge&logo=html5&logoColor=#E34F26)
 
-### ![Role](https://img.shields.io/badge/Back_End-grey?style=for-the-badge)
+### ![Role](https://img.shields.io/badge/Back_End-black?style=for-the-badge)
 ![Typescript](https://img.shields.io/badge/typescript-darkgrey?style=for-the-badge&logo=typescript&logoColor=#3178C6)
 ![node.js](https://img.shields.io/badge/node.js-darkgrey?style=for-the-badge&logo=node.js&logoColor=#339933)
 ![nestjs](https://img.shields.io/badge/nestjs-darkgrey?style=for-the-badge&logo=nestjs&logoColor=#E0234E)
