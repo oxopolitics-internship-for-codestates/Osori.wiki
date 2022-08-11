@@ -5,13 +5,17 @@ Welcome to the Osori wiki!
 ![Typescript](https://img.shields.io/badge/typescript-black?style=for-the-badge&logo=typescript&logoColor=#3178C6)
 ![styled](https://img.shields.io/badge/styled_components-black?style=for-the-badge&logo=styled-components&logoColor=#DB7093)
 ![styled](https://img.shields.io/badge/victory_chart-black?style=for-the-badge&logo=victory_chart)
-
+![styled](https://img.shields.io/badge/axios-black?style=for-the-badge&logo=axios&logoColor=#DB7093)
 
 ### ![Role](https://img.shields.io/badge/Back_End-black?style=for-the-badge)
+![Typescript](https://img.shields.io/badge/typescript-black?style=for-the-badge&logo=typescript&logoColor=#3178C6)
 ![node.js](https://img.shields.io/badge/node.js-black?style=for-the-badge&logo=node.js&logoColor=#339933)
 ![nestjs](https://img.shields.io/badge/nestjs-black?style=for-the-badge&logo=nestjs&logoColor=#E0234E)
 ![mongodb](https://img.shields.io/badge/mongodb-black?style=for-the-badge&logo=mongodb&logoColor=#47A248)
 ![mongoose](https://img.shields.io/badge/mongoose-black?style=for-the-badge&logo=mongoose)
+![ec2](https://img.shields.io/badge/Amazon_EC2-black?style=for-the-badge&logo=AmazonEC2&logoColor=#FF9900)
+
+### ![Role](https://img.shields.io/badge/Members-skyblue?style=for-the-badge)
 
 ![Role](https://img.shields.io/badge/Front-black?style=for-the-badge)![React](https://img.shields.io/badge/공인택-darkgrey?style=for-the-badge)
 
