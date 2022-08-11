@@ -2,5 +2,25 @@ Welcome to the Osori wiki!
 ![React](https://img.shields.io/badge/react-ffffff?style=for-the-badge&logo=react&logoColor=green)
 ![React](https://img.shields.io/badge/react-ffffff?style=for-the-badge&logo=react)
 ![React](https://img.shields.io/badge/react-444444?style=for-the-badge&logo=appveyor&logoColor=green)
+nodejs,nestjs typescript, mongodb, react, styled-components, mongoose
 
-[![github badge](http://img.shields.io/badge/GITHUB-darkgrey?style=for-the-badge)![github badge](http://img.shields.io/badge/공인택-black?style=for-the-badge)](https://github.com/karuiner)
+### ![Role](https://img.shields.io/badge/Front_End-blue?style=for-the-badge)
+![react](https://img.shields.io/badge/react-black?style=for-the-badge&logo=react&logoColor=#61DAFB)
+![Typescript](https://img.shields.io/badge/typescript-black?style=for-the-badge&logo=typescript&logoColor=#3178C6)
+![styled](https://img.shields.io/badge/styled_components-black?style=for-the-badge&logo=styled-components&logoColor=#DB7093)
+![styled](https://img.shields.io/badge/victory_chart-black?style=for-the-badge&logo=victory_chart)
+
+
+### ![Role](https://img.shields.io/badge/Back_End-black?style=for-the-badge)
+![node.js](https://img.shields.io/badge/node.js-black?style=for-the-badge&logo=node.js&logoColor=#339933)
+![nestjs](https://img.shields.io/badge/nestjs-black?style=for-the-badge&logo=nestjs&logoColor=#E0234E)
+![mongodb](https://img.shields.io/badge/mongodb-black?style=for-the-badge&logo=mongodb&logoColor=#47A248)
+![mongoose](https://img.shields.io/badge/mongoose-black?style=for-the-badge&logo=mongoose)
+
+![Role](https://img.shields.io/badge/Front-black?style=for-the-badge)![React](https://img.shields.io/badge/공인택-darkgrey?style=for-the-badge)
+
+
+![github badge](http://img.shields.io/badge/GITHUB-karuiner-darkgrey?style=for-the-badge)
+[![github badge](http://img.shields.io/badge/GitHUB-공인택-black?style=for-the-badge)](https://github.com/karuiner)
+[![github badge](http://img.shields.io/badge/GitHUB-신현경-black?style=for-the-badge)](https://github.com/hellohyonee)
+[![github badge](http://img.shields.io/badge/GitHUB-구영훈-black?style=for-the-badge)](https://github.com/uknwns)
