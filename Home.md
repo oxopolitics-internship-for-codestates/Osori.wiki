@@ -4,10 +4,11 @@ Welcome to the Osori wiki!
 ![react](https://img.shields.io/badge/react-darkgrey?style=for-the-badge&logo=react&logoColor=#61DAFB)
 ![Typescript](https://img.shields.io/badge/typescript-darkgrey?style=for-the-badge&logo=typescript&logoColor=#3178C6)
 ![styled](https://img.shields.io/badge/styled_components-darkgrey?style=for-the-badge&logo=styled-components&logoColor=#DB7093)
-![styled](https://img.shields.io/badge/victory_chart-darkgrey?style=for-the-badge&logo=victory_chart)
+![victory](https://img.shields.io/badge/victory_chart-darkgrey?style=for-the-badge&logo=victory_chart)
 ![styled](https://img.shields.io/badge/axios-darkgrey?style=for-the-badge&logo=axios&logoColor=#DB7093)
+![html](https://img.shields.io/badge/html-darkgrey?style=for-the-badge&logo=html5&logoColor=#E34F26)
 
-### ![Role](https://img.shields.io/badge/Back_End-darkgrey?style=for-the-badge)
+### ![Role](https://img.shields.io/badge/Back_End-grey?style=for-the-badge)
 ![Typescript](https://img.shields.io/badge/typescript-darkgrey?style=for-the-badge&logo=typescript&logoColor=#3178C6)
 ![node.js](https://img.shields.io/badge/node.js-darkgrey?style=for-the-badge&logo=node.js&logoColor=#339933)
 ![nestjs](https://img.shields.io/badge/nestjs-darkgrey?style=for-the-badge&logo=nestjs&logoColor=#E0234E)
