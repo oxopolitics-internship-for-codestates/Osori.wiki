@@ -3,3 +3,4 @@
 * [API Documents](https://intaekgong.gitbook.io/osori/)
 * [DB schema](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/DB-Schema)
 * [Prototype](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Prototype)
+* [Requirement](https://github.com/oxopolitics-internship-for-codestates/Osori/wiki/Requirement)
