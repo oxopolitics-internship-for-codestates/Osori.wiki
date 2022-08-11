@@ -1,8 +1,4 @@
 Welcome to the Osori wiki!
-![React](https://img.shields.io/badge/react-ffffff?style=for-the-badge&logo=react&logoColor=green)
-![React](https://img.shields.io/badge/react-ffffff?style=for-the-badge&logo=react)
-![React](https://img.shields.io/badge/react-444444?style=for-the-badge&logo=appveyor&logoColor=green)
-nodejs,nestjs typescript, mongodb, react, styled-components, mongoose
 
 ### ![Role](https://img.shields.io/badge/Front_End-blue?style=for-the-badge)
 ![react](https://img.shields.io/badge/react-black?style=for-the-badge&logo=react&logoColor=#61DAFB)
