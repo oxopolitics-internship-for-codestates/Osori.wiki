@@ -85,10 +85,14 @@
   * Basic
     - 아이디어 기획
     - 기획 문서 작성
+    - 일정 관리
   * Front
     - VictoryPie 차트를 이용한 통계 그래프 생성
       - 통계 항목: 전체 응답률, 남녀 전체 응답률
-    - 남녀 응답자수, 남녀 최다 응답 연령대 수치 영역 생성
+      - 남녀 응답자수, 남녀 최다 응답 연령대 수치 영역 생성
+    - VictoryPie 그래프를 radius와 innerRadius를 조정하여 donut 그래프로 구현
+    - VictoryTooltip을 활용하여 그래프 위의 응답률을 mouseOver 했을 시 donut 그래프 가운데에 응답률 표시
+    - useEffect를 이용하여 지역별 데이터를 감지 후 defaultGraph에서 요청한 지역의 데이터 그래프로 변화하는 애니메이션
     - 전반적인 CSS 수정 
     
 </details>
