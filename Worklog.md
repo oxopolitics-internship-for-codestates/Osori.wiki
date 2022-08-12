@@ -2,6 +2,7 @@
 
 <details>
 <summary>공인택</summary>
+
 * Position: Front-end -> Full-stack
 
 * Stack
@@ -45,6 +46,7 @@
 
 <details>
 <summary>구영훈</summary>
+
 * Position: Front-end
 
 * Stack
@@ -66,6 +68,7 @@
 
 <details>
 <summary>신현경</summary>
+
 * Position: Front-end
 
 * Stack
